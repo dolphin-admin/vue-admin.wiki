@@ -1,1 +1,0 @@
-We are Bit-Ocean Open Source Team!
